@@ -1,6 +1,6 @@
 # TRACE: Track-level Region Aggregation with Crop Evidence
 
-Code for the paper **"Static Training-Free Open-Vocabulary Segmenters on Video: Flicker, Hallucination, and a Space-Time Remedy"**.
+Code for the paper **"Static Training-Free Open-Vocabulary Segmenters on Driving Video: Flicker, Hallucination, and a Space-Time Remedy"**.
 
 Md Khalequzzaman Sarker Likhon, Md Malek Sarker
 
@@ -23,6 +23,29 @@ mIoU, per-frame → with TRACE (offline). Hyperparameters were selected on KITTI
 | SAM 3 per frame (reference) | 64.6 | 68.7 | 69.4 |
 
 SCLIP-style and NACLIP-style use our reimplementation of each method's attention on CLIP ViT-B/16, not the official code. With the Proxy model, the online variant is 0.4 to 2.1 mIoU below the offline one. SAM 3 is trained with concept-level mask supervision, so it is reported as a reference, not as a training-free method. All numbers, including per-class IoU and consistency metrics, are in [`results/summary.json`](results/summary.json).
+
+### Comparison with DEVA
+
+mIoU on the same per-frame predictions. [DEVA](https://github.com/hkchengrex/Tracking-Anything-with-DEVA) propagates the segments of an image model with a learned, class-agnostic video network. Semi-online DEVA looks two frames ahead, offline TRACE uses the whole clip.
+
+| Per-frame model | Set | Per-frame | DEVA online | TRACE online | DEVA semi-online | TRACE offline |
+|---|---|---|---|---|---|---|
+| Proxy (DINO ViT-B/16) | KITTI-STEP val | 34.7 | 33.3 | **41.1** | 36.3 | **41.5** |
+| Proxy (DINO ViT-B/16) | CamVid val | 45.4 | 48.8 | **57.0** | 49.9 | **57.6** |
+| Proxy (DINO ViT-B/16) | CamVid test | 39.2 | 40.6 | **44.5** | 41.1 | **46.6** |
+| MaskCLIP | KITTI-STEP val | 25.4 | 29.7\* | **38.8** | 30.5 | **39.5** |
+| MaskCLIP | CamVid val | 35.4 | 38.4 | **53.8** | 41.7 | **55.1** |
+| MaskCLIP | CamVid test | 30.7 | 31.3 | **43.0** | 33.5 | **45.0** |
+| SCLIP-style | KITTI-STEP val | 32.3 | 32.5 | **39.3** | 35.6 | **39.7** |
+| SCLIP-style | CamVid val | 35.8 | 39.5 | **46.1** | 39.9 | **47.2** |
+| SCLIP-style | CamVid test | 32.6 | 34.2 | **40.0** | 33.7 | **42.1** |
+| NACLIP-style | KITTI-STEP val | 33.0 | 32.2 | **40.7** | 35.7 | **40.9** |
+| NACLIP-style | CamVid val | 38.7 | 41.3 | **50.6** | 42.9 | **50.9** |
+| NACLIP-style | CamVid test | 36.2 | 37.5 | **44.7** | 36.0 | **47.0** |
+
+\* Online DEVA runs out of 24 GB of GPU memory on the many segments of MaskCLIP. This number uses a limit of 200 objects in memory.
+
+All DEVA runs use mixed precision. In full precision on CamVid, the mIoU of DEVA differs by at most 1.0 and its TC by at most 0.9. VCc8 is more sensitive and differs by up to 4.9 in one of the 16 runs.
 
 ## Installation
 
@@ -94,6 +117,24 @@ GPU=0 bash scripts/run_plug.sh kitti_step val
 GPU=0 PY_SAM3=/path/to/sam3/env/bin/python bash scripts/run_sam3.sh kitti_step val
 ```
 
+### DEVA baseline
+
+DEVA runs on the per-frame predictions that the scripts above write to `results/`:
+
+```bash
+git clone https://github.com/hkchengrex/Tracking-Anything-with-DEVA.git third_party/DEVA
+git -C third_party/DEVA checkout 404a112
+mkdir -p third_party/DEVA/saves
+wget -P third_party/DEVA/saves https://github.com/hkchengrex/Tracking-Anything-with-DEVA/releases/download/v1.0/DEVA-propagation.pth
+pip install "PuLP>=2.7"
+
+GPU=0 bash scripts/run_deva.sh kitti_step val
+GPU=0 bash scripts/run_deva.sh camvid val
+GPU=0 bash scripts/run_deva.sh camvid test
+```
+
+Set `DEVA_ROOT` if the repository is somewhere else. All settings of a run are stored in its `metrics.json`.
+
 The frozen configurations are in `configs/`. To keep the held-out sets clean, the code refuses to evaluate a validation or test split with a configuration that is not in one of those files.
 
 After all runs, `python tools/make_paper_numbers.py` writes the paper's main tables and numbers to `paper_output/`, and `python tools/make_qual_figure.py` makes the figure. The hallucination and coverage tables come from:
@@ -105,7 +146,7 @@ python tools/coverage.py kitti_step_val__trk2__full cache/tracks_kitti_step_val 
 
 ## Acknowledgments
 
-This code uses [SAM 2](https://github.com/facebookresearch/sam2), [RAFT](https://github.com/princeton-vl/RAFT) (torchvision), [OpenCLIP](https://github.com/mlfoundations/open_clip) and [DINO](https://github.com/facebookresearch/dino). The per-frame model follows [ProxyCLIP](https://github.com/mc-lan/ProxyCLIP).
+This code uses [SAM 2](https://github.com/facebookresearch/sam2), [RAFT](https://github.com/princeton-vl/RAFT) (torchvision), [OpenCLIP](https://github.com/mlfoundations/open_clip) and [DINO](https://github.com/facebookresearch/dino). The baseline uses [DEVA](https://github.com/hkchengrex/Tracking-Anything-with-DEVA). The per-frame model follows [ProxyCLIP](https://github.com/mc-lan/ProxyCLIP).
 
 ## License
 

@@ -281,6 +281,34 @@
       "motorcycle": 66.07,
       "bicycle": 56.61
      }
+    },
+    "deva_semionline": {
+     "mIoU": 36.3,
+     "VC8": 86.03,
+     "VCc8": 74.07,
+     "TC": 71.43,
+     "TA": 96.36,
+     "per_class": {
+      "road": 66.72,
+      "sidewalk": 28.95,
+      "building": 52.82,
+      "wall": 6.58,
+      "fence": 26.67,
+      "pole": 31.24,
+      "traffic light": 24.1,
+      "traffic sign": 41.76,
+      "vegetation": 79.53,
+      "terrain": 0.0,
+      "sky": 89.18,
+      "person": 43.98,
+      "rider": 2.98,
+      "car": 74.48,
+      "truck": 18.13,
+      "bus": 24.87,
+      "train": 11.77,
+      "motorcycle": 14.85,
+      "bicycle": 51.03
+     }
     }
    },
    "online": {
@@ -422,6 +450,34 @@
       "train": 14.48,
       "motorcycle": 48.92,
       "bicycle": 54.35
+     }
+    },
+    "deva": {
+     "mIoU": 33.3,
+     "VC8": 81.7,
+     "VCc8": 70.37,
+     "TC": 70.59,
+     "TA": 95.09,
+     "per_class": {
+      "road": 66.41,
+      "sidewalk": 30.43,
+      "building": 47.08,
+      "wall": 5.52,
+      "fence": 23.54,
+      "pole": 26.36,
+      "traffic light": 20.9,
+      "traffic sign": 34.49,
+      "vegetation": 78.23,
+      "terrain": 0.07,
+      "sky": 87.32,
+      "person": 37.52,
+      "rider": 5.02,
+      "car": 69.59,
+      "truck": 15.71,
+      "bus": 22.39,
+      "train": 11.32,
+      "motorcycle": 8.0,
+      "bicycle": 42.74
      }
     }
    }
@@ -567,6 +623,34 @@
       "motorcycle": 39.25,
       "bicycle": 56.52
      }
+    },
+    "deva_semionline": {
+     "mIoU": 30.48,
+     "VC8": 77.91,
+     "VCc8": 64.05,
+     "TC": 57.57,
+     "TA": 93.89,
+     "per_class": {
+      "road": 63.88,
+      "sidewalk": 19.86,
+      "building": 39.12,
+      "wall": 4.11,
+      "fence": 23.24,
+      "pole": 26.59,
+      "traffic light": 25.79,
+      "traffic sign": 30.5,
+      "vegetation": 72.68,
+      "terrain": 0.08,
+      "sky": 81.13,
+      "person": 15.58,
+      "rider": 1.24,
+      "car": 68.59,
+      "truck": 18.22,
+      "bus": 24.73,
+      "train": 7.43,
+      "motorcycle": 11.73,
+      "bicycle": 44.59
+     }
     }
    },
    "online": {
@@ -653,6 +737,35 @@
       "motorcycle": 37.09,
       "bicycle": 54.59
      }
+    },
+    "deva": {
+     "mIoU": 29.7,
+     "VC8": 71.28,
+     "VCc8": 59.42,
+     "TC": 61.61,
+     "TA": 91.9,
+     "per_class": {
+      "road": 65.18,
+      "sidewalk": 23.04,
+      "building": 37.02,
+      "wall": 3.56,
+      "fence": 18.06,
+      "pole": 24.36,
+      "traffic light": 23.75,
+      "traffic sign": 26.21,
+      "vegetation": 72.4,
+      "terrain": 0.48,
+      "sky": 77.29,
+      "person": 11.83,
+      "rider": 3.58,
+      "car": 68.71,
+      "truck": 18.44,
+      "bus": 28.37,
+      "train": 8.39,
+      "motorcycle": 16.93,
+      "bicycle": 36.6
+     },
+     "max_num_objects": 200
     }
    }
   },
@@ -797,6 +910,34 @@
       "motorcycle": 35.99,
       "bicycle": 58.71
      }
+    },
+    "deva_semionline": {
+     "mIoU": 35.62,
+     "VC8": 86.62,
+     "VCc8": 73.37,
+     "TC": 74.76,
+     "TA": 96.49,
+     "per_class": {
+      "road": 60.21,
+      "sidewalk": 25.84,
+      "building": 51.34,
+      "wall": 6.2,
+      "fence": 22.04,
+      "pole": 26.69,
+      "traffic light": 26.54,
+      "traffic sign": 27.23,
+      "vegetation": 77.2,
+      "terrain": 0.0,
+      "sky": 88.14,
+      "person": 27.14,
+      "rider": 0.84,
+      "car": 77.63,
+      "truck": 20.35,
+      "bus": 37.85,
+      "train": 22.78,
+      "motorcycle": 23.81,
+      "bicycle": 55.0
+     }
     }
    },
    "online": {
@@ -882,6 +1023,34 @@
       "train": 29.93,
       "motorcycle": 36.3,
       "bicycle": 56.95
+     }
+    },
+    "deva": {
+     "mIoU": 32.49,
+     "VC8": 81.56,
+     "VCc8": 69.39,
+     "TC": 72.1,
+     "TA": 94.92,
+     "per_class": {
+      "road": 60.73,
+      "sidewalk": 27.31,
+      "building": 44.48,
+      "wall": 4.88,
+      "fence": 20.78,
+      "pole": 24.24,
+      "traffic light": 22.01,
+      "traffic sign": 25.4,
+      "vegetation": 75.92,
+      "terrain": 0.0,
+      "sky": 85.77,
+      "person": 29.5,
+      "rider": 3.48,
+      "car": 73.28,
+      "truck": 17.89,
+      "bus": 28.91,
+      "train": 19.46,
+      "motorcycle": 6.39,
+      "bicycle": 46.96
      }
     }
    }
@@ -1027,6 +1196,34 @@
       "motorcycle": 25.38,
       "bicycle": 57.36
      }
+    },
+    "deva_semionline": {
+     "mIoU": 35.65,
+     "VC8": 85.22,
+     "VCc8": 72.8,
+     "TC": 69.32,
+     "TA": 96.08,
+     "per_class": {
+      "road": 67.15,
+      "sidewalk": 31.37,
+      "building": 47.65,
+      "wall": 5.24,
+      "fence": 23.51,
+      "pole": 31.07,
+      "traffic light": 25.52,
+      "traffic sign": 30.27,
+      "vegetation": 76.19,
+      "terrain": 0.0,
+      "sky": 86.92,
+      "person": 41.81,
+      "rider": 1.91,
+      "car": 74.96,
+      "truck": 19.31,
+      "bus": 33.72,
+      "train": 17.48,
+      "motorcycle": 11.54,
+      "bicycle": 51.74
+     }
     }
    },
    "online": {
@@ -1112,6 +1309,34 @@
       "train": 30.73,
       "motorcycle": 26.07,
       "bicycle": 55.74
+     }
+    },
+    "deva": {
+     "mIoU": 32.22,
+     "VC8": 78.6,
+     "VCc8": 67.19,
+     "TC": 68.84,
+     "TA": 94.22,
+     "per_class": {
+      "road": 66.21,
+      "sidewalk": 31.3,
+      "building": 41.82,
+      "wall": 4.39,
+      "fence": 21.21,
+      "pole": 25.9,
+      "traffic light": 20.76,
+      "traffic sign": 26.86,
+      "vegetation": 74.66,
+      "terrain": 0.01,
+      "sky": 84.58,
+      "person": 33.75,
+      "rider": 5.61,
+      "car": 70.07,
+      "truck": 16.43,
+      "bus": 24.53,
+      "train": 14.32,
+      "motorcycle": 6.84,
+      "bicycle": 43.0
      }
     }
    }
@@ -1407,6 +1632,26 @@
       "pedestrian": 30.78,
       "bicyclist": 45.05
      }
+    },
+    "deva_semionline": {
+     "mIoU": 49.9,
+     "VC8": 84.84,
+     "VCc8": 75.48,
+     "TC": 87.02,
+     "TA": 96.93,
+     "per_class": {
+      "sky": 91.73,
+      "building": 41.44,
+      "pole": 8.57,
+      "road": 86.93,
+      "sidewalk": 30.78,
+      "tree": 82.65,
+      "sign symbol": 31.73,
+      "fence": 47.79,
+      "car": 68.1,
+      "pedestrian": 21.33,
+      "bicyclist": 37.85
+     }
     }
    },
    "online": {
@@ -1508,6 +1753,26 @@
       "car": 77.16,
       "pedestrian": 3.9,
       "bicyclist": 38.71
+     }
+    },
+    "deva": {
+     "mIoU": 48.8,
+     "VC8": 81.69,
+     "VCc8": 73.17,
+     "TC": 84.35,
+     "TA": 96.05,
+     "per_class": {
+      "sky": 91.85,
+      "building": 41.41,
+      "pole": 8.35,
+      "road": 85.08,
+      "sidewalk": 31.74,
+      "tree": 81.97,
+      "sign symbol": 41.79,
+      "fence": 38.11,
+      "car": 66.71,
+      "pedestrian": 13.63,
+      "bicyclist": 36.12
      }
     }
    }
@@ -1613,6 +1878,26 @@
       "pedestrian": 23.21,
       "bicyclist": 39.53
      }
+    },
+    "deva_semionline": {
+     "mIoU": 41.67,
+     "VC8": 67.37,
+     "VCc8": 56.56,
+     "TC": 80.55,
+     "TA": 94.14,
+     "per_class": {
+      "sky": 78.94,
+      "building": 23.28,
+      "pole": 7.39,
+      "road": 80.12,
+      "sidewalk": 30.46,
+      "tree": 66.62,
+      "sign symbol": 30.72,
+      "fence": 43.52,
+      "car": 58.42,
+      "pedestrian": 9.91,
+      "bicyclist": 29.03
+     }
     }
    },
    "online": {
@@ -1674,6 +1959,26 @@
       "car": 72.19,
       "pedestrian": 25.89,
       "bicyclist": 36.78
+     }
+    },
+    "deva": {
+     "mIoU": 38.43,
+     "VC8": 51.99,
+     "VCc8": 43.68,
+     "TC": 76.96,
+     "TA": 89.25,
+     "per_class": {
+      "sky": 71.39,
+      "building": 24.5,
+      "pole": 8.4,
+      "road": 70.59,
+      "sidewalk": 32.06,
+      "tree": 62.32,
+      "sign symbol": 35.28,
+      "fence": 37.97,
+      "car": 54.97,
+      "pedestrian": 4.53,
+      "bicyclist": 20.71
      }
     }
    }
@@ -1779,6 +2084,26 @@
       "pedestrian": 12.12,
       "bicyclist": 45.9
      }
+    },
+    "deva_semionline": {
+     "mIoU": 39.85,
+     "VC8": 81.7,
+     "VCc8": 66.06,
+     "TC": 84.82,
+     "TA": 96.71,
+     "per_class": {
+      "sky": 91.51,
+      "building": 27.37,
+      "pole": 6.69,
+      "road": 77.01,
+      "sidewalk": 23.41,
+      "tree": 76.26,
+      "sign symbol": 18.73,
+      "fence": 15.79,
+      "car": 66.8,
+      "pedestrian": 1.14,
+      "bicyclist": 33.68
+     }
     }
    },
    "online": {
@@ -1840,6 +2165,26 @@
       "car": 74.65,
       "pedestrian": 22.65,
       "bicyclist": 46.76
+     }
+    },
+    "deva": {
+     "mIoU": 39.47,
+     "VC8": 78.64,
+     "VCc8": 63.17,
+     "TC": 81.13,
+     "TA": 95.54,
+     "per_class": {
+      "sky": 90.31,
+      "building": 27.17,
+      "pole": 6.39,
+      "road": 75.03,
+      "sidewalk": 23.55,
+      "tree": 74.63,
+      "sign symbol": 19.02,
+      "fence": 17.82,
+      "car": 64.87,
+      "pedestrian": 1.25,
+      "bicyclist": 34.14
      }
     }
    }
@@ -1945,6 +2290,26 @@
       "pedestrian": 21.99,
       "bicyclist": 43.76
      }
+    },
+    "deva_semionline": {
+     "mIoU": 42.88,
+     "VC8": 79.66,
+     "VCc8": 68.41,
+     "TC": 83.48,
+     "TA": 96.44,
+     "per_class": {
+      "sky": 88.99,
+      "building": 36.88,
+      "pole": 5.48,
+      "road": 80.41,
+      "sidewalk": 31.99,
+      "tree": 69.84,
+      "sign symbol": 25.47,
+      "fence": 32.82,
+      "car": 62.84,
+      "pedestrian": 4.62,
+      "bicyclist": 32.3
+     }
     }
    },
    "online": {
@@ -2006,6 +2371,26 @@
       "car": 70.81,
       "pedestrian": 28.06,
       "bicyclist": 44.2
+     }
+    },
+    "deva": {
+     "mIoU": 41.32,
+     "VC8": 74.27,
+     "VCc8": 63.89,
+     "TC": 81.82,
+     "TA": 94.89,
+     "per_class": {
+      "sky": 88.98,
+      "building": 34.09,
+      "pole": 6.39,
+      "road": 77.09,
+      "sidewalk": 31.02,
+      "tree": 69.48,
+      "sign symbol": 22.31,
+      "fence": 30.11,
+      "car": 57.45,
+      "pedestrian": 6.21,
+      "bicyclist": 31.34
      }
     }
    }
@@ -2277,6 +2662,26 @@
       "pedestrian": 33.0,
       "bicyclist": 11.06
      }
+    },
+    "deva_semionline": {
+     "mIoU": 41.09,
+     "VC8": 80.01,
+     "VCc8": 73.58,
+     "TC": 58.96,
+     "TA": 88.63,
+     "per_class": {
+      "sky": 80.42,
+      "building": 37.9,
+      "pole": 8.32,
+      "road": 73.71,
+      "sidewalk": 29.92,
+      "tree": 65.63,
+      "sign symbol": 24.51,
+      "fence": 23.8,
+      "car": 71.48,
+      "pedestrian": 29.38,
+      "bicyclist": 6.95
+     }
     }
    },
    "online": {
@@ -2378,6 +2783,26 @@
       "car": 79.06,
       "pedestrian": 21.46,
       "bicyclist": 9.26
+     }
+    },
+    "deva": {
+     "mIoU": 40.57,
+     "VC8": 74.46,
+     "VCc8": 67.7,
+     "TC": 58.25,
+     "TA": 85.94,
+     "per_class": {
+      "sky": 76.71,
+      "building": 31.04,
+      "pole": 8.61,
+      "road": 73.5,
+      "sidewalk": 29.36,
+      "tree": 63.58,
+      "sign symbol": 26.31,
+      "fence": 29.46,
+      "car": 71.9,
+      "pedestrian": 30.89,
+      "bicyclist": 4.86
      }
     }
    }
@@ -2483,6 +2908,26 @@
       "pedestrian": 22.62,
       "bicyclist": 7.64
      }
+    },
+    "deva_semionline": {
+     "mIoU": 33.53,
+     "VC8": 62.11,
+     "VCc8": 51.23,
+     "TC": 53.71,
+     "TA": 85.52,
+     "per_class": {
+      "sky": 69.4,
+      "building": 25.93,
+      "pole": 7.26,
+      "road": 64.63,
+      "sidewalk": 27.36,
+      "tree": 58.16,
+      "sign symbol": 20.89,
+      "fence": 17.59,
+      "car": 62.3,
+      "pedestrian": 10.79,
+      "bicyclist": 4.53
+     }
     }
    },
    "online": {
@@ -2544,6 +2989,26 @@
       "car": 75.95,
       "pedestrian": 21.27,
       "bicyclist": 5.71
+     }
+    },
+    "deva": {
+     "mIoU": 31.27,
+     "VC8": 43.0,
+     "VCc8": 35.1,
+     "TC": 52.97,
+     "TA": 77.5,
+     "per_class": {
+      "sky": 57.9,
+      "building": 33.03,
+      "pole": 6.33,
+      "road": 57.94,
+      "sidewalk": 29.34,
+      "tree": 52.02,
+      "sign symbol": 26.64,
+      "fence": 16.39,
+      "car": 55.78,
+      "pedestrian": 6.68,
+      "bicyclist": 1.88
      }
     }
    }
@@ -2649,6 +3114,26 @@
       "pedestrian": 21.19,
       "bicyclist": 12.25
      }
+    },
+    "deva_semionline": {
+     "mIoU": 33.7,
+     "VC8": 72.75,
+     "VCc8": 63.43,
+     "TC": 61.14,
+     "TA": 87.72,
+     "per_class": {
+      "sky": 78.46,
+      "building": 28.02,
+      "pole": 2.38,
+      "road": 62.09,
+      "sidewalk": 28.73,
+      "tree": 64.38,
+      "sign symbol": 12.14,
+      "fence": 23.4,
+      "car": 63.96,
+      "pedestrian": 1.27,
+      "bicyclist": 5.9
+     }
     }
    },
    "online": {
@@ -2710,6 +3195,26 @@
       "car": 75.77,
       "pedestrian": 14.09,
       "bicyclist": 7.97
+     }
+    },
+    "deva": {
+     "mIoU": 34.21,
+     "VC8": 65.52,
+     "VCc8": 55.11,
+     "TC": 58.26,
+     "TA": 85.46,
+     "per_class": {
+      "sky": 72.61,
+      "building": 27.96,
+      "pole": 4.66,
+      "road": 55.78,
+      "sidewalk": 30.81,
+      "tree": 59.56,
+      "sign symbol": 21.93,
+      "fence": 20.41,
+      "car": 61.52,
+      "pedestrian": 17.26,
+      "bicyclist": 3.84
      }
     }
    }
@@ -2815,6 +3320,26 @@
       "pedestrian": 33.15,
       "bicyclist": 10.61
      }
+    },
+    "deva_semionline": {
+     "mIoU": 36.03,
+     "VC8": 67.7,
+     "VCc8": 56.16,
+     "TC": 58.08,
+     "TA": 87.63,
+     "per_class": {
+      "sky": 80.7,
+      "building": 34.95,
+      "pole": 5.04,
+      "road": 53.06,
+      "sidewalk": 30.56,
+      "tree": 63.08,
+      "sign symbol": 12.76,
+      "fence": 22.86,
+      "car": 60.87,
+      "pedestrian": 26.41,
+      "bicyclist": 6.01
+     }
     }
    },
    "online": {
@@ -2876,6 +3401,26 @@
       "car": 76.33,
       "pedestrian": 28.63,
       "bicyclist": 7.5
+     }
+    },
+    "deva": {
+     "mIoU": 37.55,
+     "VC8": 58.72,
+     "VCc8": 50.94,
+     "TC": 55.02,
+     "TA": 83.04,
+     "per_class": {
+      "sky": 77.68,
+      "building": 34.61,
+      "pole": 7.18,
+      "road": 55.93,
+      "sidewalk": 33.25,
+      "tree": 61.96,
+      "sign symbol": 25.61,
+      "fence": 24.8,
+      "car": 60.89,
+      "pedestrian": 26.55,
+      "bicyclist": 4.57
      }
     }
    }
